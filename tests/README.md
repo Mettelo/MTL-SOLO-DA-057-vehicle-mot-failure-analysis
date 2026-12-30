@@ -1,7 +1,3 @@
-# Validation tests
+# Testing
 
-Implement or document checks with expected results, actual results and evidence paths:
-- Join cardinality checked and distinct tests not confused with failure item counts.
-- Cohort, period, reason grouping and code definitions recorded.
-- Sample sizes/denominators visible; missing/unknown data explicitly handled.
-- Three review priorities supported by output figures and scope limitations.
+Execute T1–T5 defined in [acceptance criteria](../project/ACCEPTANCE_CRITERIA.md). Keep any synthetic logic fixtures explicitly labelled and separate from observed data. Record actual results in [test-results template](../docs/03-validation/test_results.csv), and include reproducible test code or independent checks as appropriate.

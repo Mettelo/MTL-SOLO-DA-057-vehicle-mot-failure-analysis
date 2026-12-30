@@ -1,53 +1,61 @@
-# Mettelo Final Submission — MTL-IND-DA-007
+# Mettelo Solo Project — Final Submission | MTL-SOLO-DA-007
 
-**Project:** Vehicle MOT Failure Analysis
+Participant: [complete]
 
-**Participant:**
+Master specification URL: https://github.com/Mettelo/MTL-IND-DA-007-vehicle-mot-failure-analysis (record reviewed commit; use current canonical URL if renamed.)
 
-**Repository URL:**
+Delivery repo/commit/tag/date: [complete] — final tag `v1.0-mettelo-submission`
 
-**Final tag:** `v1.0-mettelo-submission`
+Designated Mettelo reviewer access: [verify]
 
-## 1. Business problem and decision
-Use one official year of anonymised MOT results and failure item records to identify frequent failure categories within a bounded vehicle cohort.
+## 1. Commissioned decision
+Prioritise three recorded failure categories for preventive-maintenance checklist investigation, not individual roadworthiness assessments.
 
-Which three inspection-failure categories should the service manager investigate for preventive checklist improvements?
+Actual scope and deviations: [complete]
 
-Your summary:
+## 2. Data/environment
+Exact source locator/version, licence/attribution, hash, data scope and actual row count, OS, dependencies, tested commands and actual paid-service spend: [complete]
 
-## 2. Data
-Source exact URL/version, original file(s), licence and attribution, scope/row count, grain and limitations (link manifest):
+## 3. Deliverable and acceptance evidence
+| Deliverable | Final-commit artefact/evidence | Actual result | Gate/status |
+|---|---|---|---|
+| D1 | [link] | [complete] | NOT RUN |
+| D2 | [link] | [complete] | NOT RUN |
+| D3 | [link] | [complete] | NOT RUN |
+| D4 | [link] | [complete] | NOT RUN |
+| D5 | [link] | [complete] | NOT RUN |
+| D6 | [link] | [complete] | NOT RUN |
 
-## 3. Method and implementation
-Briefly explain method, choices, baseline or independent check, setup/run instructions and link to code or artefact:
-
-## 4. Core deliverables
-- D1: Reproducible SQL/Python analysis and join-quality summary. — [evidence link]()
-- D2: Failure-category ranking with denominators and 3–4 visuals. — [evidence link]()
-- D3: Short operational recommendation memo. — [evidence link]()
-
-## 5. Validation results
-| Mandatory evidence | Expected | Actual/result | Evidence path | Pass/fail |
+## 4. KPI outcomes
+| ID | Actual numerator/denominator or units | Value | Target status | Evidence |
 |---|---|---|---|---|
-| Join cardinality checked and distinct tests not confused with failure item counts. | | | | |
-| Cohort, period, reason grouping and code definitions recorded. | | | | |
-| Sample sizes/denominators visible; missing/unknown data explicitly handled. | | | | |
-| Three review priorities supported by output figures and scope limitations. | | | | |
+| K1 — Item frequency | [complete] | [complete] | NOT RUN | [link] |
+| K2 — Affected test share | [complete] | [complete] | NOT RUN | [link] |
+| K3 — Link completeness | [complete] | [complete] | NOT RUN | [link] |
+| K4 — Review evidence | [complete] | [complete] | NOT RUN | [link] |
 
-## 6. Business findings and next steps
-2–3 evidence-based findings; recommendation or review priorities; uncertainty:
+## 5. Test outcomes
+| Test | Actual observation | Pass/fail/blocked | Evidence and retest |
+|---|---|---|---|
+| T1 One-to-many | [complete] | NOT RUN | [link] |
+| T2 Code coverage | [complete] | NOT RUN | [link] |
+| T3 Key validity | [complete] | NOT RUN | [link] |
+| T4 Reconcile | [complete] | NOT RUN | [link] |
+| T5 Segment/priority | [complete] | NOT RUN | [link] |
 
-## 7. Limitations and reproducibility
-Hardware/software versions, runtime if relevant, instructions, source constraints, excluded work, failure modes:
+## 6. Decision and findings
+| Finding | Measured evidence | Implication / uncertainty |
+|---|---|---|
+| F1 | | |
+| F2 | | |
+| F3 | | |
 
-## 8. Individual contribution and assistance
-Link contribution record, explain independent work and any external/AI assistance:
+Two next actions: [complete]. Material risk or unanswered question: [complete]. Decision (ACCEPT / REWORK / BLOCKED; pilot status distinct): [complete].
 
-## Final QA
-- [ ] Source provenance, licence and attribution recorded.
-- [ ] All required deliverables linked and validated.
-- [ ] Core is reproducible without required paid services.
-- [ ] No unsupported claims or fabricated results.
-- [ ] No credentials or inappropriate raw files committed.
-- [ ] Designated Mettelo reviewer access verified.
-- [ ] Final version tagged and URL submitted.
+## 7. Reproducibility and contribution
+Actual tested run steps, clean rerun comparison, evidence link, assistance disclosure and contribution record: [complete].
+
+## 8. Reviewer rubric
+Score per dimension /100, gate outcomes AC1–AC6, critical defects and review decision: [complete by reviewer; self-review label if applicable].
+
+No completed tests/results from the challenge master. Unexecuted items remain NOT RUN/BLOCKED.

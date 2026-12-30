@@ -1,0 +1,6 @@
+test_id,procedure,expected,actual,evidence_path,status,defect,retest_date
+"T1 One-to-many","Fixture one failed test + two distinct items in same category.","2 item rows but 1 affected test.","","","NOT RUN","",""
+"T2 Code coverage","Unmapped failure code / advisory fixture.","Unknown retained; advisory excluded from failure metric unless source definition qualifies.","","","NOT RUN","",""
+"T3 Key validity","Check result test IDs and unmatched item keys.","No silent join inflation; fallback if relationship unproved.","","","NOT RUN","",""
+"T4 Reconcile","Recalculate item totals and distinct test denominator separately.","Exact match and exclusions logged.","","","NOT RUN","",""
+"T5 Segment/priority","Verify five underlying cases, denominator eligibility and top 3 ranking.","Agreement; suppressed small groups not ranked.","","","NOT RUN","",""

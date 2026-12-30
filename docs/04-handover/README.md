@@ -1,12 +1,7 @@
-# Technical/analytical handover
+# Sponsor decision and technical handover
 
-## Your required work
-Produce 3–4 clear visualisations and a concise maintenance investigation checklist; do not infer causal relationships or issue individual safety advice.
+Decision: Prioritise three recorded failure categories for preventive-maintenance checklist investigation, not individual roadworthiness assessments.
 
-## Evidence to record
-- Decisions and rationale specific to the project
-- Actual source/implementation or evidence paths
-- Findings, validation results and limitations (do not invent outcomes)
+Write a 300–500 word sponsor memo with 3 measured findings, 2 next actions and one risk/unknown. Report target achievements and misses, recommend pilot/rework/retain where appropriate. Include practical runbook and known constraints.
 
-## Participant notes
-Complete this document during delivery; replace these prompts with evidence.
+`docs/04-handover/recommendation.md` — three category priorities with counts/rates, limits and proposed investigations.

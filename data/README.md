@@ -1,0 +1,25 @@
+# Data Sources and Acquisition
+
+## Required dataset
+**DVSA Anonymised MOT test results and failure item extracts (2025)**
+
+https://open.data.dvsa.gov.uk/mot-anonymised/index.html
+
+## Acquisition steps
+Download testing data results extracts (2025) and testing data failure item extracts (2025) ZIPs from the DVSA page. Read documentation/data definitions. Use chunked CSV reading / DuckDB to select a fixed manageable cohort, e.g. one month if dates permit or deterministic subset of up to 50,000 test IDs; filter failure items to those IDs. If a documented shared identifier cannot be confirmed, use failure items alone and report item counts, not test-level rates.
+
+1. Record publisher, exact selected dataset/file/version URL and date of access before processing.
+2. Preserve the source file locally in `data/raw/`; inspect the original headers and source notes. For generated sample data retain version/seed/configuration. Record file size and SHA-256 where practical.
+3. Record the fixed scope/subset, data grain, field mapping and actual rows retained. Save derived or cleaned records to `data/processed/`; use relative/configurable paths.
+4. Complete the [source manifest](metadata/SOURCE_MANIFEST.md) and data dictionary. If the official download changes or necessary fields are unavailable, stop and report it before using an alternative; use only documented fallback options in the brief.
+
+## Key fields and grain
+Test ID and date, outcome/result code, make/model, failure item identifier/description or code, severity if available; inspect actual schema and official code definitions. One test may have multiple failure items; count distinct tests separately from item records.
+
+## Licence and attribution
+UK Open Government Licence; DVSA attribution and OGL link https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/; do not attempt re-identification.
+
+For CC BY 4.0 information see https://creativecommons.org/licenses/by/4.0/. For OGL see https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/. Record any asset-specific exception and keep upstream notices if redistribution is permitted. Source-link access is used by default: this specification does not mirror raw data, and does not give permission to redistribute files beyond their upstream licences. No personal/confidential data may be added; no re-identification. Keep business context clearly labelled as fictional.
+
+## Data handling
+Do not commit bulk source data, model weights, secrets or personal information. Record acquisition and transformation commands. Preserve source codes and note missingness, revisions, measurement definition, sampling and limitations. A small derived aggregate may be included if licence and privacy checks permit it.

@@ -14,6 +14,13 @@ This is a bounded, simulated professional assignment using published data. You a
 
 ## 2. Start here: get the data
 
+**Download first:** [Data download and access guide](data/DOWNLOAD_GUIDE.md) — direct file links, alternate publisher routes, exact file choices, large-file handling and first data check.
+
+- [2025 MOT test result ZIP](https://edh-dvsa-data-gov-uk-files-prod.s3.eu-west-1.amazonaws.com/dft_test_result_extracts_2025.zip)
+- [2025 MOT failure item ZIP](https://edh-dvsa-data-gov-uk-files-prod.s3.eu-west-1.amazonaws.com/dft_test_item_extracts_2025.zip)
+
+
+
 **Dataset:** [DVSA Anonymised MOT test results and failure item extracts (2025)](https://open.data.dvsa.gov.uk/mot-anonymised/index.html).
 
 1. Go to the [DVSA anonymised MOT data portal](https://open.data.dvsa.gov.uk/mot-anonymised/index.html). Read the results and test-item documentation before downloading.

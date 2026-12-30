@@ -1,5 +1,8 @@
 # Data Sources and Acquisition
 
+**Start with [Download and access guide](DOWNLOAD_GUIDE.md).** It contains direct/alternative source links and the data readiness gate.
+
+
 ## Required dataset
 **DVSA Anonymised MOT test results and failure item extracts (2025)**
 
